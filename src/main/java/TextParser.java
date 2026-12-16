@@ -21,12 +21,9 @@ public class TextParser {
             if(sc.hasNextInt()){ m = sc.nextInt();}
             if(sc.hasNextInt()){ k = sc.nextInt();}
             if(sc.hasNextFloat()){ spread = sc.nextFloat();}
-            if(sc.hasNextFloat()){ burnTicks = sc.nextInt();}
+            if(sc.hasNextInt()){ burnTicks = sc.nextInt();}
             if(sc.hasNextLong()){ seed = sc.nextLong();}
             sc.close();
-            if(k>(n*m)){
-                k=n*m;
-            }
             Logger.log("Loaded instructions with values: n="+n+", m="+m+", k="+k +", spread="+spread+", burnTicks="+burnTicks +", seed="+seed);
         }catch(FileNotFoundException e){
             Logger.log("Error: File not found");

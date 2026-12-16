@@ -4644,3 +4644,1307 @@
 2026-12-16 11:34:16: Generating grass tiles
 2026-12-16 11:34:16: Generating beautiful trees
 2026-12-16 11:34:16: Successfully generated forest
+2026-12-16 11:40:53: loading instructions
+2026-12-16 11:40:53: Loaded instructions with values: n=50, m=50, k=1, spread=0.3, burnTicks=5, seed=27134300560400
+2026-12-16 11:40:53: Generating forest...
+2026-12-16 11:40:53: Generating grass tiles
+2026-12-16 11:40:53: Generating beautiful trees
+2026-12-16 11:40:53: Successfully generated forest
+2026-12-16 11:41:17: loading instructions
+2026-12-16 11:41:17: Loaded instructions with values: n=50, m=50, k=1, spread=0.3, burnTicks=5, seed=27158527645100
+2026-12-16 11:41:18: Generating forest...
+2026-12-16 11:41:18: Generating grass tiles
+2026-12-16 11:41:18: Generating beautiful trees
+2026-12-16 11:41:18: Successfully generated forest
+2026-12-16 11:48:57: loading instructions
+2026-12-16 11:48:57: Loaded instructions with values: n=50, m=50, k=1, spread=0.3, burnTicks=5, seed=27617785644300
+2026-12-16 11:48:57: Generating forest...
+2026-12-16 11:48:57: Generating grass tiles
+2026-12-16 11:48:57: Generating beautiful trees
+2026-12-16 11:48:57: Successfully generated forest
+2026-12-16 11:48:58: Starting ignition...
+2026-12-16 11:48:58: Finished ignition
+2026-12-16 11:48:58: Spreading fire...
+2026-12-16 11:48:58: Updating burn time
+2026-12-16 11:48:58: Finished updating burn time
+2026-12-16 11:48:58: Finished spreading fire
+2026-12-16 11:48:58: Spreading fire...
+2026-12-16 11:48:58: Updating burn time
+2026-12-16 11:48:58: Finished updating burn time
+2026-12-16 11:48:58: Finished spreading fire
+2026-12-16 11:48:58: Spreading fire...
+2026-12-16 11:48:58: Updating burn time
+2026-12-16 11:48:58: Finished updating burn time
+2026-12-16 11:48:58: Finished spreading fire
+2026-12-16 11:48:58: Spreading fire...
+2026-12-16 11:48:58: Updating burn time
+2026-12-16 11:48:58: Finished updating burn time
+2026-12-16 11:48:58: Finished spreading fire
+2026-12-16 11:48:58: Spreading fire...
+2026-12-16 11:48:58: Updating burn time
+2026-12-16 11:48:58: Finished updating burn time
+2026-12-16 11:48:58: Finished spreading fire
+2026-12-16 11:48:59: Spreading fire...
+2026-12-16 11:48:59: Updating burn time
+2026-12-16 11:48:59: Finished updating burn time
+2026-12-16 11:48:59: Finished spreading fire
+2026-12-16 11:48:59: Spreading fire...
+2026-12-16 11:48:59: Updating burn time
+2026-12-16 11:48:59: Finished updating burn time
+2026-12-16 11:48:59: Finished spreading fire
+2026-12-16 11:48:59: Spreading fire...
+2026-12-16 11:48:59: Updating burn time
+2026-12-16 11:48:59: Finished updating burn time
+2026-12-16 11:48:59: Finished spreading fire
+2026-12-16 11:48:59: Spreading fire...
+2026-12-16 11:48:59: Updating burn time
+2026-12-16 11:48:59: Finished updating burn time
+2026-12-16 11:48:59: Finished spreading fire
+2026-12-16 11:48:59: Spreading fire...
+2026-12-16 11:48:59: Updating burn time
+2026-12-16 11:48:59: Finished updating burn time
+2026-12-16 11:48:59: Finished spreading fire
+2026-12-16 11:48:59: Spreading fire...
+2026-12-16 11:48:59: Updating burn time
+2026-12-16 11:48:59: Finished updating burn time
+2026-12-16 11:48:59: Finished spreading fire
+2026-12-16 11:48:59: Spreading fire...
+2026-12-16 11:48:59: Updating burn time
+2026-12-16 11:48:59: Finished updating burn time
+2026-12-16 11:48:59: Finished spreading fire
+2026-12-16 11:48:59: Spreading fire...
+2026-12-16 11:48:59: Updating burn time
+2026-12-16 11:48:59: Finished updating burn time
+2026-12-16 11:48:59: Finished spreading fire
+2026-12-16 11:48:59: Spreading fire...
+2026-12-16 11:48:59: Updating burn time
+2026-12-16 11:48:59: Finished updating burn time
+2026-12-16 11:48:59: Finished spreading fire
+2026-12-16 11:49:00: Spreading fire...
+2026-12-16 11:49:00: Updating burn time
+2026-12-16 11:49:00: Finished updating burn time
+2026-12-16 11:49:00: Finished spreading fire
+2026-12-16 11:49:00: Spreading fire...
+2026-12-16 11:49:00: Updating burn time
+2026-12-16 11:49:00: Finished updating burn time
+2026-12-16 11:49:00: Finished spreading fire
+2026-12-16 11:49:00: Spreading fire...
+2026-12-16 11:49:00: Updating burn time
+2026-12-16 11:49:00: Finished updating burn time
+2026-12-16 11:49:00: Finished spreading fire
+2026-12-16 11:49:00: Spreading fire...
+2026-12-16 11:49:00: Updating burn time
+2026-12-16 11:49:00: Finished updating burn time
+2026-12-16 11:49:00: Finished spreading fire
+2026-12-16 11:49:00: Spreading fire...
+2026-12-16 11:49:00: Updating burn time
+2026-12-16 11:49:00: Finished updating burn time
+2026-12-16 11:49:00: Finished spreading fire
+2026-12-16 11:49:00: Spreading fire...
+2026-12-16 11:49:00: Updating burn time
+2026-12-16 11:49:00: Finished updating burn time
+2026-12-16 11:49:00: Finished spreading fire
+2026-12-16 11:49:00: Spreading fire...
+2026-12-16 11:49:00: Updating burn time
+2026-12-16 11:49:00: Finished updating burn time
+2026-12-16 11:49:00: Finished spreading fire
+2026-12-16 11:49:00: Spreading fire...
+2026-12-16 11:49:00: Updating burn time
+2026-12-16 11:49:00: Finished updating burn time
+2026-12-16 11:49:00: Finished spreading fire
+2026-12-16 11:49:00: Spreading fire...
+2026-12-16 11:49:00: Updating burn time
+2026-12-16 11:49:00: Finished updating burn time
+2026-12-16 11:49:00: Finished spreading fire
+2026-12-16 11:49:01: Spreading fire...
+2026-12-16 11:49:01: Updating burn time
+2026-12-16 11:49:01: Finished updating burn time
+2026-12-16 11:49:01: Finished spreading fire
+2026-12-16 11:49:01: Spreading fire...
+2026-12-16 11:49:01: Updating burn time
+2026-12-16 11:49:01: Finished updating burn time
+2026-12-16 11:49:01: Finished spreading fire
+2026-12-16 11:49:01: Spreading fire...
+2026-12-16 11:49:01: Updating burn time
+2026-12-16 11:49:01: Finished updating burn time
+2026-12-16 11:49:01: Finished spreading fire
+2026-12-16 11:49:01: Spreading fire...
+2026-12-16 11:49:01: Updating burn time
+2026-12-16 11:49:01: Finished updating burn time
+2026-12-16 11:49:01: Finished spreading fire
+2026-12-16 11:49:01: Spreading fire...
+2026-12-16 11:49:01: Updating burn time
+2026-12-16 11:49:01: Finished updating burn time
+2026-12-16 11:49:01: Finished spreading fire
+2026-12-16 11:49:01: Spreading fire...
+2026-12-16 11:49:01: Updating burn time
+2026-12-16 11:49:01: Finished updating burn time
+2026-12-16 11:49:01: Finished spreading fire
+2026-12-16 11:49:01: Spreading fire...
+2026-12-16 11:49:01: Updating burn time
+2026-12-16 11:49:01: Finished updating burn time
+2026-12-16 11:49:01: Finished spreading fire
+2026-12-16 11:49:01: Spreading fire...
+2026-12-16 11:49:01: Updating burn time
+2026-12-16 11:49:01: Finished updating burn time
+2026-12-16 11:49:01: Finished spreading fire
+2026-12-16 11:49:01: Spreading fire...
+2026-12-16 11:49:01: Updating burn time
+2026-12-16 11:49:01: Finished updating burn time
+2026-12-16 11:49:01: Finished spreading fire
+2026-12-16 11:49:02: Spreading fire...
+2026-12-16 11:49:02: Updating burn time
+2026-12-16 11:49:02: Finished updating burn time
+2026-12-16 11:49:02: Finished spreading fire
+2026-12-16 11:49:02: Spreading fire...
+2026-12-16 11:49:02: Updating burn time
+2026-12-16 11:49:02: Finished updating burn time
+2026-12-16 11:49:02: Finished spreading fire
+2026-12-16 11:49:02: Spreading fire...
+2026-12-16 11:49:02: Updating burn time
+2026-12-16 11:49:02: Finished updating burn time
+2026-12-16 11:49:02: Finished spreading fire
+2026-12-16 11:49:02: Spreading fire...
+2026-12-16 11:49:02: Updating burn time
+2026-12-16 11:49:02: Finished updating burn time
+2026-12-16 11:49:02: Finished spreading fire
+2026-12-16 11:49:02: Spreading fire...
+2026-12-16 11:49:02: Updating burn time
+2026-12-16 11:49:02: Finished updating burn time
+2026-12-16 11:49:02: Finished spreading fire
+2026-12-16 11:49:02: Spreading fire...
+2026-12-16 11:49:02: Updating burn time
+2026-12-16 11:49:02: Finished updating burn time
+2026-12-16 11:49:02: Finished spreading fire
+2026-12-16 11:49:02: Spreading fire...
+2026-12-16 11:49:02: Updating burn time
+2026-12-16 11:49:02: Finished updating burn time
+2026-12-16 11:49:02: Finished spreading fire
+2026-12-16 11:49:02: Spreading fire...
+2026-12-16 11:49:02: Updating burn time
+2026-12-16 11:49:02: Finished updating burn time
+2026-12-16 11:49:02: Finished spreading fire
+2026-12-16 11:49:03: Spreading fire...
+2026-12-16 11:49:03: Updating burn time
+2026-12-16 11:49:03: Finished updating burn time
+2026-12-16 11:49:03: Finished spreading fire
+2026-12-16 11:49:03: Spreading fire...
+2026-12-16 11:49:03: Updating burn time
+2026-12-16 11:49:03: Finished updating burn time
+2026-12-16 11:49:03: Finished spreading fire
+2026-12-16 11:49:03: Spreading fire...
+2026-12-16 11:49:03: Updating burn time
+2026-12-16 11:49:03: Finished updating burn time
+2026-12-16 11:49:03: Finished spreading fire
+2026-12-16 11:49:03: Spreading fire...
+2026-12-16 11:49:03: Updating burn time
+2026-12-16 11:49:03: Finished updating burn time
+2026-12-16 11:49:03: Finished spreading fire
+2026-12-16 11:49:03: Spreading fire...
+2026-12-16 11:49:03: Updating burn time
+2026-12-16 11:49:03: Finished updating burn time
+2026-12-16 11:49:03: Finished spreading fire
+2026-12-16 11:49:03: Spreading fire...
+2026-12-16 11:49:03: Updating burn time
+2026-12-16 11:49:03: Finished updating burn time
+2026-12-16 11:49:03: Finished spreading fire
+2026-12-16 11:49:03: Spreading fire...
+2026-12-16 11:49:03: Updating burn time
+2026-12-16 11:49:03: Finished updating burn time
+2026-12-16 11:49:03: Finished spreading fire
+2026-12-16 11:49:03: Spreading fire...
+2026-12-16 11:49:03: Updating burn time
+2026-12-16 11:49:03: Finished updating burn time
+2026-12-16 11:49:03: Finished spreading fire
+2026-12-16 11:49:03: Spreading fire...
+2026-12-16 11:49:03: Updating burn time
+2026-12-16 11:49:03: Finished updating burn time
+2026-12-16 11:49:03: Finished spreading fire
+2026-12-16 11:49:04: Spreading fire...
+2026-12-16 11:49:04: Updating burn time
+2026-12-16 11:49:04: Finished updating burn time
+2026-12-16 11:49:04: Finished spreading fire
+2026-12-16 11:49:04: Spreading fire...
+2026-12-16 11:49:04: Updating burn time
+2026-12-16 11:49:04: Finished updating burn time
+2026-12-16 11:49:04: Finished spreading fire
+2026-12-16 11:49:04: Spreading fire...
+2026-12-16 11:49:04: Updating burn time
+2026-12-16 11:49:04: Finished updating burn time
+2026-12-16 11:49:04: Finished spreading fire
+2026-12-16 11:49:04: Spreading fire...
+2026-12-16 11:49:04: Updating burn time
+2026-12-16 11:49:04: Finished updating burn time
+2026-12-16 11:49:04: Finished spreading fire
+2026-12-16 11:49:04: Spreading fire...
+2026-12-16 11:49:04: Updating burn time
+2026-12-16 11:49:04: Finished updating burn time
+2026-12-16 11:49:04: Finished spreading fire
+2026-12-16 11:49:04: Spreading fire...
+2026-12-16 11:49:04: Updating burn time
+2026-12-16 11:49:04: Finished updating burn time
+2026-12-16 11:49:04: Finished spreading fire
+2026-12-16 11:49:04: Spreading fire...
+2026-12-16 11:49:04: Updating burn time
+2026-12-16 11:49:04: Finished updating burn time
+2026-12-16 11:49:04: Finished spreading fire
+2026-12-16 11:49:04: Spreading fire...
+2026-12-16 11:49:04: Updating burn time
+2026-12-16 11:49:04: Finished updating burn time
+2026-12-16 11:49:04: Finished spreading fire
+2026-12-16 11:49:04: Spreading fire...
+2026-12-16 11:49:04: Updating burn time
+2026-12-16 11:49:04: Finished updating burn time
+2026-12-16 11:49:04: Finished spreading fire
+2026-12-16 11:49:05: Spreading fire...
+2026-12-16 11:49:05: Updating burn time
+2026-12-16 11:49:05: Finished updating burn time
+2026-12-16 11:49:05: Finished spreading fire
+2026-12-16 11:49:05: Spreading fire...
+2026-12-16 11:49:05: Updating burn time
+2026-12-16 11:49:05: Finished updating burn time
+2026-12-16 11:49:05: Finished spreading fire
+2026-12-16 11:49:05: Spreading fire...
+2026-12-16 11:49:05: Updating burn time
+2026-12-16 11:49:05: Finished updating burn time
+2026-12-16 11:49:05: Finished spreading fire
+2026-12-16 11:49:05: Spreading fire...
+2026-12-16 11:49:05: Updating burn time
+2026-12-16 11:49:05: Finished updating burn time
+2026-12-16 11:49:05: Finished spreading fire
+2026-12-16 11:49:05: Spreading fire...
+2026-12-16 11:49:05: Updating burn time
+2026-12-16 11:49:05: Finished updating burn time
+2026-12-16 11:49:05: Finished spreading fire
+2026-12-16 11:49:05: Spreading fire...
+2026-12-16 11:49:05: Updating burn time
+2026-12-16 11:49:05: Finished updating burn time
+2026-12-16 11:49:05: Finished spreading fire
+2026-12-16 11:49:05: Spreading fire...
+2026-12-16 11:49:05: Updating burn time
+2026-12-16 11:49:05: Finished updating burn time
+2026-12-16 11:49:05: Finished spreading fire
+2026-12-16 11:49:05: Spreading fire...
+2026-12-16 11:49:05: Updating burn time
+2026-12-16 11:49:05: Finished updating burn time
+2026-12-16 11:49:05: Finished spreading fire
+2026-12-16 11:49:05: Spreading fire...
+2026-12-16 11:49:05: Updating burn time
+2026-12-16 11:49:05: Finished updating burn time
+2026-12-16 11:49:05: Finished spreading fire
+2026-12-16 11:49:06: Spreading fire...
+2026-12-16 11:49:06: Updating burn time
+2026-12-16 11:49:06: Finished updating burn time
+2026-12-16 11:49:06: Finished spreading fire
+2026-12-16 11:49:06: Spreading fire...
+2026-12-16 11:49:06: Updating burn time
+2026-12-16 11:49:06: Finished updating burn time
+2026-12-16 11:49:06: Finished spreading fire
+2026-12-16 11:49:06: Spreading fire...
+2026-12-16 11:49:06: Updating burn time
+2026-12-16 11:49:06: Finished updating burn time
+2026-12-16 11:49:06: Finished spreading fire
+2026-12-16 11:49:06: Spreading fire...
+2026-12-16 11:49:06: Updating burn time
+2026-12-16 11:49:06: Finished updating burn time
+2026-12-16 11:49:06: Finished spreading fire
+2026-12-16 11:49:06: Spreading fire...
+2026-12-16 11:49:06: Updating burn time
+2026-12-16 11:49:06: Finished updating burn time
+2026-12-16 11:49:06: Finished spreading fire
+2026-12-16 11:49:06: Spreading fire...
+2026-12-16 11:49:06: Updating burn time
+2026-12-16 11:49:06: Finished updating burn time
+2026-12-16 11:49:06: Finished spreading fire
+2026-12-16 11:49:06: Spreading fire...
+2026-12-16 11:49:06: Updating burn time
+2026-12-16 11:49:06: Finished updating burn time
+2026-12-16 11:49:06: Finished spreading fire
+2026-12-16 11:49:06: Spreading fire...
+2026-12-16 11:49:06: Updating burn time
+2026-12-16 11:49:06: Finished updating burn time
+2026-12-16 11:49:06: Finished spreading fire
+2026-12-16 11:49:06: Spreading fire...
+2026-12-16 11:49:06: Updating burn time
+2026-12-16 11:49:06: Finished updating burn time
+2026-12-16 11:49:06: Finished spreading fire
+2026-12-16 11:49:07: Spreading fire...
+2026-12-16 11:49:07: Updating burn time
+2026-12-16 11:49:07: Finished updating burn time
+2026-12-16 11:49:07: Finished spreading fire
+2026-12-16 11:49:07: Spreading fire...
+2026-12-16 11:49:07: Updating burn time
+2026-12-16 11:49:07: Finished updating burn time
+2026-12-16 11:49:07: Finished spreading fire
+2026-12-16 11:49:07: Spreading fire...
+2026-12-16 11:49:07: Updating burn time
+2026-12-16 11:49:07: Finished updating burn time
+2026-12-16 11:49:07: Finished spreading fire
+2026-12-16 11:49:07: Spreading fire...
+2026-12-16 11:49:07: Updating burn time
+2026-12-16 11:49:07: Finished updating burn time
+2026-12-16 11:49:07: Finished spreading fire
+2026-12-16 11:49:07: Spreading fire...
+2026-12-16 11:49:07: Updating burn time
+2026-12-16 11:49:07: Finished updating burn time
+2026-12-16 11:49:07: Finished spreading fire
+2026-12-16 11:49:07: Spreading fire...
+2026-12-16 11:49:07: Updating burn time
+2026-12-16 11:49:07: Finished updating burn time
+2026-12-16 11:49:07: Finished spreading fire
+2026-12-16 11:49:07: Spreading fire...
+2026-12-16 11:49:07: Updating burn time
+2026-12-16 11:49:07: Finished updating burn time
+2026-12-16 11:49:07: Finished spreading fire
+2026-12-16 11:49:07: Spreading fire...
+2026-12-16 11:49:07: Updating burn time
+2026-12-16 11:49:07: Finished updating burn time
+2026-12-16 11:49:07: Finished spreading fire
+2026-12-16 11:49:07: Spreading fire...
+2026-12-16 11:49:07: Updating burn time
+2026-12-16 11:49:07: Finished updating burn time
+2026-12-16 11:49:07: Finished spreading fire
+2026-12-16 11:49:08: Spreading fire...
+2026-12-16 11:49:08: Updating burn time
+2026-12-16 11:49:08: Finished updating burn time
+2026-12-16 11:49:08: Finished spreading fire
+2026-12-16 11:49:08: Spreading fire...
+2026-12-16 11:49:08: Updating burn time
+2026-12-16 11:49:08: Finished updating burn time
+2026-12-16 11:49:08: Finished spreading fire
+2026-12-16 11:49:08: Spreading fire...
+2026-12-16 11:49:08: Updating burn time
+2026-12-16 11:49:08: Finished updating burn time
+2026-12-16 11:49:08: Finished spreading fire
+2026-12-16 11:49:08: Spreading fire...
+2026-12-16 11:49:08: Updating burn time
+2026-12-16 11:49:08: Finished updating burn time
+2026-12-16 11:49:08: Finished spreading fire
+2026-12-16 11:49:08: Spreading fire...
+2026-12-16 11:49:08: Updating burn time
+2026-12-16 11:49:08: Finished updating burn time
+2026-12-16 11:49:08: Finished spreading fire
+2026-12-16 11:49:08: Spreading fire...
+2026-12-16 11:49:08: Updating burn time
+2026-12-16 11:49:08: Finished updating burn time
+2026-12-16 11:49:08: Finished spreading fire
+2026-12-16 11:49:09: Generating forest...
+2026-12-16 11:49:09: Generating grass tiles
+2026-12-16 11:49:09: Generating beautiful trees
+2026-12-16 11:49:09: Successfully generated forest
+2026-12-16 11:49:10: Starting ignition...
+2026-12-16 11:49:10: Finished ignition
+2026-12-16 11:49:10: Spreading fire...
+2026-12-16 11:49:10: Updating burn time
+2026-12-16 11:49:10: Finished updating burn time
+2026-12-16 11:49:10: Finished spreading fire
+2026-12-16 11:49:10: Spreading fire...
+2026-12-16 11:49:10: Updating burn time
+2026-12-16 11:49:10: Finished updating burn time
+2026-12-16 11:49:10: Finished spreading fire
+2026-12-16 11:49:10: Spreading fire...
+2026-12-16 11:49:10: Updating burn time
+2026-12-16 11:49:10: Finished updating burn time
+2026-12-16 11:49:10: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:11: Spreading fire...
+2026-12-16 11:49:11: Updating burn time
+2026-12-16 11:49:11: Finished updating burn time
+2026-12-16 11:49:11: Finished spreading fire
+2026-12-16 11:49:12: Spreading fire...
+2026-12-16 11:49:12: Updating burn time
+2026-12-16 11:49:12: Finished updating burn time
+2026-12-16 11:49:12: Finished spreading fire
+2026-12-16 11:49:12: Spreading fire...
+2026-12-16 11:49:12: Updating burn time
+2026-12-16 11:49:12: Finished updating burn time
+2026-12-16 11:49:12: Finished spreading fire
+2026-12-16 11:49:12: Spreading fire...
+2026-12-16 11:49:12: Updating burn time
+2026-12-16 11:49:12: Finished updating burn time
+2026-12-16 11:49:12: Finished spreading fire
+2026-12-16 11:49:12: Spreading fire...
+2026-12-16 11:49:12: Updating burn time
+2026-12-16 11:49:12: Finished updating burn time
+2026-12-16 11:49:12: Finished spreading fire
+2026-12-16 11:49:12: Spreading fire...
+2026-12-16 11:49:12: Updating burn time
+2026-12-16 11:49:12: Finished updating burn time
+2026-12-16 11:49:12: Finished spreading fire
+2026-12-16 11:49:12: Spreading fire...
+2026-12-16 11:49:12: Updating burn time
+2026-12-16 11:49:12: Finished updating burn time
+2026-12-16 11:49:12: Finished spreading fire
+2026-12-16 11:49:12: Spreading fire...
+2026-12-16 11:49:12: Updating burn time
+2026-12-16 11:49:12: Finished updating burn time
+2026-12-16 11:49:12: Finished spreading fire
+2026-12-16 11:49:12: Spreading fire...
+2026-12-16 11:49:12: Updating burn time
+2026-12-16 11:49:12: Finished updating burn time
+2026-12-16 11:49:12: Finished spreading fire
+2026-12-16 11:49:12: Spreading fire...
+2026-12-16 11:49:12: Updating burn time
+2026-12-16 11:49:12: Finished updating burn time
+2026-12-16 11:49:12: Finished spreading fire
+2026-12-16 11:49:13: Spreading fire...
+2026-12-16 11:49:13: Updating burn time
+2026-12-16 11:49:13: Finished updating burn time
+2026-12-16 11:49:13: Finished spreading fire
+2026-12-16 11:49:13: Spreading fire...
+2026-12-16 11:49:13: Updating burn time
+2026-12-16 11:49:13: Finished updating burn time
+2026-12-16 11:49:13: Finished spreading fire
+2026-12-16 11:49:13: Spreading fire...
+2026-12-16 11:49:13: Updating burn time
+2026-12-16 11:49:13: Finished updating burn time
+2026-12-16 11:49:13: Finished spreading fire
+2026-12-16 11:49:13: Spreading fire...
+2026-12-16 11:49:13: Updating burn time
+2026-12-16 11:49:13: Finished updating burn time
+2026-12-16 11:49:13: Finished spreading fire
+2026-12-16 11:49:13: Spreading fire...
+2026-12-16 11:49:13: Updating burn time
+2026-12-16 11:49:13: Finished updating burn time
+2026-12-16 11:49:13: Finished spreading fire
+2026-12-16 11:49:13: Spreading fire...
+2026-12-16 11:49:13: Updating burn time
+2026-12-16 11:49:13: Finished updating burn time
+2026-12-16 11:49:13: Finished spreading fire
+2026-12-16 11:49:13: Spreading fire...
+2026-12-16 11:49:13: Updating burn time
+2026-12-16 11:49:13: Finished updating burn time
+2026-12-16 11:49:13: Finished spreading fire
+2026-12-16 11:49:13: Spreading fire...
+2026-12-16 11:49:13: Updating burn time
+2026-12-16 11:49:13: Finished updating burn time
+2026-12-16 11:49:13: Finished spreading fire
+2026-12-16 11:49:13: Spreading fire...
+2026-12-16 11:49:13: Updating burn time
+2026-12-16 11:49:13: Finished updating burn time
+2026-12-16 11:49:13: Finished spreading fire
+2026-12-16 11:49:14: Spreading fire...
+2026-12-16 11:49:14: Updating burn time
+2026-12-16 11:49:14: Finished updating burn time
+2026-12-16 11:49:14: Finished spreading fire
+2026-12-16 11:49:14: Spreading fire...
+2026-12-16 11:49:14: Updating burn time
+2026-12-16 11:49:14: Finished updating burn time
+2026-12-16 11:49:14: Finished spreading fire
+2026-12-16 11:49:14: Spreading fire...
+2026-12-16 11:49:14: Updating burn time
+2026-12-16 11:49:14: Finished updating burn time
+2026-12-16 11:49:14: Finished spreading fire
+2026-12-16 11:49:14: Spreading fire...
+2026-12-16 11:49:14: Updating burn time
+2026-12-16 11:49:14: Finished updating burn time
+2026-12-16 11:49:14: Finished spreading fire
+2026-12-16 11:49:14: Spreading fire...
+2026-12-16 11:49:14: Updating burn time
+2026-12-16 11:49:14: Finished updating burn time
+2026-12-16 11:49:14: Finished spreading fire
+2026-12-16 11:49:14: Spreading fire...
+2026-12-16 11:49:14: Updating burn time
+2026-12-16 11:49:14: Finished updating burn time
+2026-12-16 11:49:14: Finished spreading fire
+2026-12-16 11:49:14: Spreading fire...
+2026-12-16 11:49:14: Updating burn time
+2026-12-16 11:49:14: Finished updating burn time
+2026-12-16 11:49:14: Finished spreading fire
+2026-12-16 11:49:14: Spreading fire...
+2026-12-16 11:49:14: Updating burn time
+2026-12-16 11:49:14: Finished updating burn time
+2026-12-16 11:49:14: Finished spreading fire
+2026-12-16 11:49:14: Spreading fire...
+2026-12-16 11:49:14: Updating burn time
+2026-12-16 11:49:14: Finished updating burn time
+2026-12-16 11:49:14: Finished spreading fire
+2026-12-16 11:49:15: Spreading fire...
+2026-12-16 11:49:15: Updating burn time
+2026-12-16 11:49:15: Finished updating burn time
+2026-12-16 11:49:15: Finished spreading fire
+2026-12-16 11:49:15: Spreading fire...
+2026-12-16 11:49:15: Updating burn time
+2026-12-16 11:49:15: Finished updating burn time
+2026-12-16 11:49:15: Finished spreading fire
+2026-12-16 11:49:15: Spreading fire...
+2026-12-16 11:49:15: Updating burn time
+2026-12-16 11:49:15: Finished updating burn time
+2026-12-16 11:49:15: Finished spreading fire
+2026-12-16 11:49:15: Spreading fire...
+2026-12-16 11:49:15: Updating burn time
+2026-12-16 11:49:15: Finished updating burn time
+2026-12-16 11:49:15: Finished spreading fire
+2026-12-16 11:49:15: Spreading fire...
+2026-12-16 11:49:15: Updating burn time
+2026-12-16 11:49:15: Finished updating burn time
+2026-12-16 11:49:15: Finished spreading fire
+2026-12-16 11:49:15: Spreading fire...
+2026-12-16 11:49:15: Updating burn time
+2026-12-16 11:49:15: Finished updating burn time
+2026-12-16 11:49:15: Finished spreading fire
+2026-12-16 11:49:15: Spreading fire...
+2026-12-16 11:49:15: Updating burn time
+2026-12-16 11:49:15: Finished updating burn time
+2026-12-16 11:49:15: Finished spreading fire
+2026-12-16 11:49:15: Spreading fire...
+2026-12-16 11:49:15: Updating burn time
+2026-12-16 11:49:15: Finished updating burn time
+2026-12-16 11:49:15: Finished spreading fire
+2026-12-16 11:49:15: Spreading fire...
+2026-12-16 11:49:15: Updating burn time
+2026-12-16 11:49:15: Finished updating burn time
+2026-12-16 11:49:15: Finished spreading fire
+2026-12-16 11:49:16: Spreading fire...
+2026-12-16 11:49:16: Updating burn time
+2026-12-16 11:49:16: Finished updating burn time
+2026-12-16 11:49:16: Finished spreading fire
+2026-12-16 11:49:16: Spreading fire...
+2026-12-16 11:49:16: Updating burn time
+2026-12-16 11:49:16: Finished updating burn time
+2026-12-16 11:49:16: Finished spreading fire
+2026-12-16 11:49:16: Spreading fire...
+2026-12-16 11:49:16: Updating burn time
+2026-12-16 11:49:16: Finished updating burn time
+2026-12-16 11:49:16: Finished spreading fire
+2026-12-16 11:49:16: Spreading fire...
+2026-12-16 11:49:16: Updating burn time
+2026-12-16 11:49:16: Finished updating burn time
+2026-12-16 11:49:16: Finished spreading fire
+2026-12-16 11:49:16: Spreading fire...
+2026-12-16 11:49:16: Updating burn time
+2026-12-16 11:49:16: Finished updating burn time
+2026-12-16 11:49:16: Finished spreading fire
+2026-12-16 11:49:16: Spreading fire...
+2026-12-16 11:49:16: Updating burn time
+2026-12-16 11:49:16: Finished updating burn time
+2026-12-16 11:49:16: Finished spreading fire
+2026-12-16 11:49:16: Spreading fire...
+2026-12-16 11:49:16: Updating burn time
+2026-12-16 11:49:16: Finished updating burn time
+2026-12-16 11:49:16: Finished spreading fire
+2026-12-16 11:49:16: Spreading fire...
+2026-12-16 11:49:16: Updating burn time
+2026-12-16 11:49:16: Finished updating burn time
+2026-12-16 11:49:16: Finished spreading fire
+2026-12-16 11:49:16: Spreading fire...
+2026-12-16 11:49:16: Updating burn time
+2026-12-16 11:49:16: Finished updating burn time
+2026-12-16 11:49:16: Finished spreading fire
+2026-12-16 11:49:17: Spreading fire...
+2026-12-16 11:49:17: Updating burn time
+2026-12-16 11:49:17: Finished updating burn time
+2026-12-16 11:49:17: Finished spreading fire
+2026-12-16 11:49:17: Spreading fire...
+2026-12-16 11:49:17: Updating burn time
+2026-12-16 11:49:17: Finished updating burn time
+2026-12-16 11:49:17: Finished spreading fire
+2026-12-16 11:49:17: Spreading fire...
+2026-12-16 11:49:17: Updating burn time
+2026-12-16 11:49:17: Finished updating burn time
+2026-12-16 11:49:17: Finished spreading fire
+2026-12-16 11:49:17: Spreading fire...
+2026-12-16 11:49:17: Updating burn time
+2026-12-16 11:49:17: Finished updating burn time
+2026-12-16 11:49:17: Finished spreading fire
+2026-12-16 11:49:17: Spreading fire...
+2026-12-16 11:49:17: Updating burn time
+2026-12-16 11:49:17: Finished updating burn time
+2026-12-16 11:49:17: Finished spreading fire
+2026-12-16 11:49:17: Spreading fire...
+2026-12-16 11:49:17: Updating burn time
+2026-12-16 11:49:17: Finished updating burn time
+2026-12-16 11:49:17: Finished spreading fire
+2026-12-16 11:49:17: Spreading fire...
+2026-12-16 11:49:17: Updating burn time
+2026-12-16 11:49:17: Finished updating burn time
+2026-12-16 11:49:17: Finished spreading fire
+2026-12-16 11:49:17: Spreading fire...
+2026-12-16 11:49:17: Updating burn time
+2026-12-16 11:49:17: Finished updating burn time
+2026-12-16 11:49:17: Finished spreading fire
+2026-12-16 11:49:17: Spreading fire...
+2026-12-16 11:49:17: Updating burn time
+2026-12-16 11:49:17: Finished updating burn time
+2026-12-16 11:49:17: Finished spreading fire
+2026-12-16 11:49:18: Spreading fire...
+2026-12-16 11:49:18: Updating burn time
+2026-12-16 11:49:18: Finished updating burn time
+2026-12-16 11:49:18: Finished spreading fire
+2026-12-16 11:49:18: Spreading fire...
+2026-12-16 11:49:18: Updating burn time
+2026-12-16 11:49:18: Finished updating burn time
+2026-12-16 11:49:18: Finished spreading fire
+2026-12-16 11:49:18: Spreading fire...
+2026-12-16 11:49:18: Updating burn time
+2026-12-16 11:49:18: Finished updating burn time
+2026-12-16 11:49:18: Finished spreading fire
+2026-12-16 11:49:18: Spreading fire...
+2026-12-16 11:49:18: Updating burn time
+2026-12-16 11:49:18: Finished updating burn time
+2026-12-16 11:49:18: Finished spreading fire
+2026-12-16 11:49:18: Spreading fire...
+2026-12-16 11:49:18: Updating burn time
+2026-12-16 11:49:18: Finished updating burn time
+2026-12-16 11:49:18: Finished spreading fire
+2026-12-16 11:49:18: Spreading fire...
+2026-12-16 11:49:18: Updating burn time
+2026-12-16 11:49:18: Finished updating burn time
+2026-12-16 11:49:18: Finished spreading fire
+2026-12-16 11:49:18: Spreading fire...
+2026-12-16 11:49:18: Updating burn time
+2026-12-16 11:49:18: Finished updating burn time
+2026-12-16 11:49:18: Finished spreading fire
+2026-12-16 11:49:18: Spreading fire...
+2026-12-16 11:49:18: Updating burn time
+2026-12-16 11:49:18: Finished updating burn time
+2026-12-16 11:49:18: Finished spreading fire
+2026-12-16 11:49:18: Spreading fire...
+2026-12-16 11:49:18: Updating burn time
+2026-12-16 11:49:18: Finished updating burn time
+2026-12-16 11:49:18: Finished spreading fire
+2026-12-16 11:49:19: Spreading fire...
+2026-12-16 11:49:19: Updating burn time
+2026-12-16 11:49:19: Finished updating burn time
+2026-12-16 11:49:19: Finished spreading fire
+2026-12-16 11:49:19: Spreading fire...
+2026-12-16 11:49:19: Updating burn time
+2026-12-16 11:49:19: Finished updating burn time
+2026-12-16 11:49:19: Finished spreading fire
+2026-12-16 11:49:19: Spreading fire...
+2026-12-16 11:49:19: Updating burn time
+2026-12-16 11:49:19: Finished updating burn time
+2026-12-16 11:49:19: Finished spreading fire
+2026-12-16 11:49:19: Spreading fire...
+2026-12-16 11:49:19: Updating burn time
+2026-12-16 11:49:19: Finished updating burn time
+2026-12-16 11:49:19: Finished spreading fire
+2026-12-16 11:49:19: Spreading fire...
+2026-12-16 11:49:19: Updating burn time
+2026-12-16 11:49:19: Finished updating burn time
+2026-12-16 11:49:19: Finished spreading fire
+2026-12-16 11:49:19: Spreading fire...
+2026-12-16 11:49:19: Updating burn time
+2026-12-16 11:49:19: Finished updating burn time
+2026-12-16 11:49:19: Finished spreading fire
+2026-12-16 11:49:19: Spreading fire...
+2026-12-16 11:49:19: Updating burn time
+2026-12-16 11:49:19: Finished updating burn time
+2026-12-16 11:49:19: Finished spreading fire
+2026-12-16 11:49:19: Spreading fire...
+2026-12-16 11:49:19: Updating burn time
+2026-12-16 11:49:19: Finished updating burn time
+2026-12-16 11:49:19: Finished spreading fire
+2026-12-16 11:49:19: Spreading fire...
+2026-12-16 11:49:19: Updating burn time
+2026-12-16 11:49:19: Finished updating burn time
+2026-12-16 11:49:19: Finished spreading fire
+2026-12-16 11:49:20: Spreading fire...
+2026-12-16 11:49:20: Updating burn time
+2026-12-16 11:49:20: Finished updating burn time
+2026-12-16 11:49:20: Finished spreading fire
+2026-12-16 11:49:20: Spreading fire...
+2026-12-16 11:49:20: Updating burn time
+2026-12-16 11:49:20: Finished updating burn time
+2026-12-16 11:49:20: Finished spreading fire
+2026-12-16 11:49:20: Spreading fire...
+2026-12-16 11:49:20: Updating burn time
+2026-12-16 11:49:20: Finished updating burn time
+2026-12-16 11:49:20: Finished spreading fire
+2026-12-16 11:49:20: Spreading fire...
+2026-12-16 11:49:20: Updating burn time
+2026-12-16 11:49:20: Finished updating burn time
+2026-12-16 11:49:20: Finished spreading fire
+2026-12-16 11:49:20: Spreading fire...
+2026-12-16 11:49:20: Updating burn time
+2026-12-16 11:49:20: Finished updating burn time
+2026-12-16 11:49:20: Finished spreading fire
+2026-12-16 11:49:21: Generating forest...
+2026-12-16 11:49:21: Generating grass tiles
+2026-12-16 11:49:21: Generating beautiful trees
+2026-12-16 11:49:21: Successfully generated forest
+2026-12-16 11:49:32: Starting ignition...
+2026-12-16 11:49:32: Finished ignition
+2026-12-16 11:49:32: Spreading fire...
+2026-12-16 11:49:32: Updating burn time
+2026-12-16 11:49:32: Finished updating burn time
+2026-12-16 11:49:32: Finished spreading fire
+2026-12-16 11:49:32: Spreading fire...
+2026-12-16 11:49:32: Updating burn time
+2026-12-16 11:49:32: Finished updating burn time
+2026-12-16 11:49:32: Finished spreading fire
+2026-12-16 11:49:32: Spreading fire...
+2026-12-16 11:49:32: Updating burn time
+2026-12-16 11:49:32: Finished updating burn time
+2026-12-16 11:49:32: Finished spreading fire
+2026-12-16 11:49:32: Spreading fire...
+2026-12-16 11:49:32: Updating burn time
+2026-12-16 11:49:32: Finished updating burn time
+2026-12-16 11:49:32: Finished spreading fire
+2026-12-16 11:49:32: Spreading fire...
+2026-12-16 11:49:32: Updating burn time
+2026-12-16 11:49:32: Finished updating burn time
+2026-12-16 11:49:32: Finished spreading fire
+2026-12-16 11:49:32: Spreading fire...
+2026-12-16 11:49:32: Updating burn time
+2026-12-16 11:49:32: Finished updating burn time
+2026-12-16 11:49:32: Finished spreading fire
+2026-12-16 11:49:33: Spreading fire...
+2026-12-16 11:49:33: Updating burn time
+2026-12-16 11:49:33: Finished updating burn time
+2026-12-16 11:49:33: Finished spreading fire
+2026-12-16 11:49:33: Spreading fire...
+2026-12-16 11:49:33: Updating burn time
+2026-12-16 11:49:33: Finished updating burn time
+2026-12-16 11:49:33: Finished spreading fire
+2026-12-16 11:49:33: Spreading fire...
+2026-12-16 11:49:33: Updating burn time
+2026-12-16 11:49:33: Finished updating burn time
+2026-12-16 11:49:33: Finished spreading fire
+2026-12-16 11:49:33: Spreading fire...
+2026-12-16 11:49:33: Updating burn time
+2026-12-16 11:49:33: Finished updating burn time
+2026-12-16 11:49:33: Finished spreading fire
+2026-12-16 11:49:33: Spreading fire...
+2026-12-16 11:49:33: Updating burn time
+2026-12-16 11:49:33: Finished updating burn time
+2026-12-16 11:49:33: Finished spreading fire
+2026-12-16 11:49:33: Spreading fire...
+2026-12-16 11:49:33: Updating burn time
+2026-12-16 11:49:33: Finished updating burn time
+2026-12-16 11:49:33: Finished spreading fire
+2026-12-16 11:49:33: Spreading fire...
+2026-12-16 11:49:33: Updating burn time
+2026-12-16 11:49:33: Finished updating burn time
+2026-12-16 11:49:33: Finished spreading fire
+2026-12-16 11:49:33: Spreading fire...
+2026-12-16 11:49:33: Updating burn time
+2026-12-16 11:49:33: Finished updating burn time
+2026-12-16 11:49:33: Finished spreading fire
+2026-12-16 11:49:33: Spreading fire...
+2026-12-16 11:49:33: Updating burn time
+2026-12-16 11:49:33: Finished updating burn time
+2026-12-16 11:49:33: Finished spreading fire
+2026-12-16 11:49:34: Spreading fire...
+2026-12-16 11:49:34: Updating burn time
+2026-12-16 11:49:34: Finished updating burn time
+2026-12-16 11:49:34: Finished spreading fire
+2026-12-16 11:49:34: Spreading fire...
+2026-12-16 11:49:34: Updating burn time
+2026-12-16 11:49:34: Finished updating burn time
+2026-12-16 11:49:34: Finished spreading fire
+2026-12-16 11:49:34: Spreading fire...
+2026-12-16 11:49:34: Updating burn time
+2026-12-16 11:49:34: Finished updating burn time
+2026-12-16 11:49:34: Finished spreading fire
+2026-12-16 11:49:34: Spreading fire...
+2026-12-16 11:49:34: Updating burn time
+2026-12-16 11:49:34: Finished updating burn time
+2026-12-16 11:49:34: Finished spreading fire
+2026-12-16 11:49:34: Spreading fire...
+2026-12-16 11:49:34: Updating burn time
+2026-12-16 11:49:34: Finished updating burn time
+2026-12-16 11:49:34: Finished spreading fire
+2026-12-16 11:49:34: Spreading fire...
+2026-12-16 11:49:34: Updating burn time
+2026-12-16 11:49:34: Finished updating burn time
+2026-12-16 11:49:34: Finished spreading fire
+2026-12-16 11:49:34: Spreading fire...
+2026-12-16 11:49:34: Updating burn time
+2026-12-16 11:49:34: Finished updating burn time
+2026-12-16 11:49:34: Finished spreading fire
+2026-12-16 11:49:34: Spreading fire...
+2026-12-16 11:49:34: Updating burn time
+2026-12-16 11:49:34: Finished updating burn time
+2026-12-16 11:49:34: Finished spreading fire
+2026-12-16 11:49:34: Spreading fire...
+2026-12-16 11:49:34: Updating burn time
+2026-12-16 11:49:34: Finished updating burn time
+2026-12-16 11:49:34: Finished spreading fire
+2026-12-16 11:49:35: Spreading fire...
+2026-12-16 11:49:35: Updating burn time
+2026-12-16 11:49:35: Finished updating burn time
+2026-12-16 11:49:35: Finished spreading fire
+2026-12-16 11:49:35: Spreading fire...
+2026-12-16 11:49:35: Updating burn time
+2026-12-16 11:49:35: Finished updating burn time
+2026-12-16 11:49:35: Finished spreading fire
+2026-12-16 11:49:35: Spreading fire...
+2026-12-16 11:49:35: Updating burn time
+2026-12-16 11:49:35: Finished updating burn time
+2026-12-16 11:49:35: Finished spreading fire
+2026-12-16 11:49:35: Spreading fire...
+2026-12-16 11:49:35: Updating burn time
+2026-12-16 11:49:35: Finished updating burn time
+2026-12-16 11:49:35: Finished spreading fire
+2026-12-16 11:49:35: Spreading fire...
+2026-12-16 11:49:35: Updating burn time
+2026-12-16 11:49:35: Finished updating burn time
+2026-12-16 11:49:35: Finished spreading fire
+2026-12-16 11:49:35: Spreading fire...
+2026-12-16 11:49:35: Updating burn time
+2026-12-16 11:49:35: Finished updating burn time
+2026-12-16 11:49:35: Finished spreading fire
+2026-12-16 11:49:35: Spreading fire...
+2026-12-16 11:49:35: Updating burn time
+2026-12-16 11:49:35: Finished updating burn time
+2026-12-16 11:49:35: Finished spreading fire
+2026-12-16 11:49:35: Spreading fire...
+2026-12-16 11:49:35: Updating burn time
+2026-12-16 11:49:35: Finished updating burn time
+2026-12-16 11:49:35: Finished spreading fire
+2026-12-16 11:49:35: Spreading fire...
+2026-12-16 11:49:35: Updating burn time
+2026-12-16 11:49:35: Finished updating burn time
+2026-12-16 11:49:35: Finished spreading fire
+2026-12-16 11:49:36: Spreading fire...
+2026-12-16 11:49:36: Updating burn time
+2026-12-16 11:49:36: Finished updating burn time
+2026-12-16 11:49:36: Finished spreading fire
+2026-12-16 11:49:36: Spreading fire...
+2026-12-16 11:49:36: Updating burn time
+2026-12-16 11:49:36: Finished updating burn time
+2026-12-16 11:49:36: Finished spreading fire
+2026-12-16 11:49:36: Spreading fire...
+2026-12-16 11:49:36: Updating burn time
+2026-12-16 11:49:36: Finished updating burn time
+2026-12-16 11:49:36: Finished spreading fire
+2026-12-16 11:49:36: Spreading fire...
+2026-12-16 11:49:36: Updating burn time
+2026-12-16 11:49:36: Finished updating burn time
+2026-12-16 11:49:36: Finished spreading fire
+2026-12-16 11:49:36: Spreading fire...
+2026-12-16 11:49:36: Updating burn time
+2026-12-16 11:49:36: Finished updating burn time
+2026-12-16 11:49:36: Finished spreading fire
+2026-12-16 11:49:36: Spreading fire...
+2026-12-16 11:49:36: Updating burn time
+2026-12-16 11:49:36: Finished updating burn time
+2026-12-16 11:49:36: Finished spreading fire
+2026-12-16 11:49:36: Spreading fire...
+2026-12-16 11:49:36: Updating burn time
+2026-12-16 11:49:36: Finished updating burn time
+2026-12-16 11:49:36: Finished spreading fire
+2026-12-16 11:49:36: Spreading fire...
+2026-12-16 11:49:36: Updating burn time
+2026-12-16 11:49:36: Finished updating burn time
+2026-12-16 11:49:36: Finished spreading fire
+2026-12-16 11:49:36: Spreading fire...
+2026-12-16 11:49:36: Updating burn time
+2026-12-16 11:49:36: Finished updating burn time
+2026-12-16 11:49:36: Finished spreading fire
+2026-12-16 11:49:37: Spreading fire...
+2026-12-16 11:49:37: Updating burn time
+2026-12-16 11:49:37: Finished updating burn time
+2026-12-16 11:49:37: Finished spreading fire
+2026-12-16 11:49:37: Spreading fire...
+2026-12-16 11:49:37: Updating burn time
+2026-12-16 11:49:37: Finished updating burn time
+2026-12-16 11:49:37: Finished spreading fire
+2026-12-16 11:49:37: Spreading fire...
+2026-12-16 11:49:37: Updating burn time
+2026-12-16 11:49:37: Finished updating burn time
+2026-12-16 11:49:37: Finished spreading fire
+2026-12-16 11:49:37: Spreading fire...
+2026-12-16 11:49:37: Updating burn time
+2026-12-16 11:49:37: Finished updating burn time
+2026-12-16 11:49:37: Finished spreading fire
+2026-12-16 11:49:37: Spreading fire...
+2026-12-16 11:49:37: Updating burn time
+2026-12-16 11:49:37: Finished updating burn time
+2026-12-16 11:49:37: Finished spreading fire
+2026-12-16 11:49:37: Spreading fire...
+2026-12-16 11:49:37: Updating burn time
+2026-12-16 11:49:37: Finished updating burn time
+2026-12-16 11:49:37: Finished spreading fire
+2026-12-16 11:49:37: Spreading fire...
+2026-12-16 11:49:37: Updating burn time
+2026-12-16 11:49:37: Finished updating burn time
+2026-12-16 11:49:37: Finished spreading fire
+2026-12-16 11:49:37: Spreading fire...
+2026-12-16 11:49:37: Updating burn time
+2026-12-16 11:49:37: Finished updating burn time
+2026-12-16 11:49:37: Finished spreading fire
+2026-12-16 11:49:37: Spreading fire...
+2026-12-16 11:49:37: Updating burn time
+2026-12-16 11:49:37: Finished updating burn time
+2026-12-16 11:49:37: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:38: Spreading fire...
+2026-12-16 11:49:38: Updating burn time
+2026-12-16 11:49:38: Finished updating burn time
+2026-12-16 11:49:38: Finished spreading fire
+2026-12-16 11:49:39: Spreading fire...
+2026-12-16 11:49:39: Updating burn time
+2026-12-16 11:49:39: Finished updating burn time
+2026-12-16 11:49:39: Finished spreading fire
+2026-12-16 11:49:39: Spreading fire...
+2026-12-16 11:49:39: Updating burn time
+2026-12-16 11:49:39: Finished updating burn time
+2026-12-16 11:49:39: Finished spreading fire
+2026-12-16 11:49:39: Spreading fire...
+2026-12-16 11:49:39: Updating burn time
+2026-12-16 11:49:39: Finished updating burn time
+2026-12-16 11:49:39: Finished spreading fire
+2026-12-16 11:49:39: Spreading fire...
+2026-12-16 11:49:39: Updating burn time
+2026-12-16 11:49:39: Finished updating burn time
+2026-12-16 11:49:39: Finished spreading fire
+2026-12-16 11:49:39: Spreading fire...
+2026-12-16 11:49:39: Updating burn time
+2026-12-16 11:49:39: Finished updating burn time
+2026-12-16 11:49:39: Finished spreading fire
+2026-12-16 11:49:39: Spreading fire...
+2026-12-16 11:49:39: Updating burn time
+2026-12-16 11:49:39: Finished updating burn time
+2026-12-16 11:49:39: Finished spreading fire
+2026-12-16 11:49:39: Spreading fire...
+2026-12-16 11:49:39: Updating burn time
+2026-12-16 11:49:39: Finished updating burn time
+2026-12-16 11:49:39: Finished spreading fire
+2026-12-16 11:50:10: loading instructions
+2026-12-16 11:50:10: Loaded instructions with values: n=50, m=50, k=1, spread=0.001, burnTicks=5, seed=27691307010800
+2026-12-16 11:50:10: Generating forest...
+2026-12-16 11:50:10: Generating grass tiles
+2026-12-16 11:50:10: Generating beautiful trees
+2026-12-16 11:50:10: Successfully generated forest
+2026-12-16 11:50:12: Starting ignition...
+2026-12-16 11:50:12: Finished ignition
+2026-12-16 11:50:12: Spreading fire...
+2026-12-16 11:50:12: Updating burn time
+2026-12-16 11:50:12: Finished updating burn time
+2026-12-16 11:50:12: Finished spreading fire
+2026-12-16 11:50:12: Spreading fire...
+2026-12-16 11:50:12: Updating burn time
+2026-12-16 11:50:12: Finished updating burn time
+2026-12-16 11:50:12: Finished spreading fire
+2026-12-16 11:50:12: Spreading fire...
+2026-12-16 11:50:12: Updating burn time
+2026-12-16 11:50:12: Finished updating burn time
+2026-12-16 11:50:12: Finished spreading fire
+2026-12-16 11:50:12: Spreading fire...
+2026-12-16 11:50:12: Updating burn time
+2026-12-16 11:50:12: Finished updating burn time
+2026-12-16 11:50:12: Finished spreading fire
+2026-12-16 11:50:12: Spreading fire...
+2026-12-16 11:50:12: Updating burn time
+2026-12-16 11:50:12: Finished updating burn time
+2026-12-16 11:50:12: Finished spreading fire
+2026-12-16 11:50:13: Spreading fire...
+2026-12-16 11:50:13: Updating burn time
+2026-12-16 11:50:13: Finished updating burn time
+2026-12-16 11:50:13: Finished spreading fire
+2026-12-16 11:50:13: Spreading fire...
+2026-12-16 11:50:13: Updating burn time
+2026-12-16 11:50:13: Finished updating burn time
+2026-12-16 11:50:13: Finished spreading fire
+2026-12-16 11:50:13: Spreading fire...
+2026-12-16 11:50:13: Updating burn time
+2026-12-16 11:50:13: Finished updating burn time
+2026-12-16 11:50:13: Finished spreading fire
+2026-12-16 11:50:13: Spreading fire...
+2026-12-16 11:50:13: Updating burn time
+2026-12-16 11:50:13: Finished updating burn time
+2026-12-16 11:50:13: Finished spreading fire
+2026-12-16 11:50:14: Generating forest...
+2026-12-16 11:50:14: Generating grass tiles
+2026-12-16 11:50:14: Generating beautiful trees
+2026-12-16 11:50:14: Successfully generated forest
+2026-12-16 11:50:19: loading instructions
+2026-12-16 11:50:19: Loaded instructions with values: n=50, m=50, k=1, spread=0.3, burnTicks=5, seed=27699863114600
+2026-12-16 11:50:19: Generating forest...
+2026-12-16 11:50:19: Generating grass tiles
+2026-12-16 11:50:19: Generating beautiful trees
+2026-12-16 11:50:19: Successfully generated forest
+2026-12-16 11:50:20: Starting ignition...
+2026-12-16 11:50:20: Finished ignition
+2026-12-16 11:50:20: Spreading fire...
+2026-12-16 11:50:20: Updating burn time
+2026-12-16 11:50:20: Finished updating burn time
+2026-12-16 11:50:20: Finished spreading fire
+2026-12-16 11:50:20: Spreading fire...
+2026-12-16 11:50:20: Updating burn time
+2026-12-16 11:50:20: Finished updating burn time
+2026-12-16 11:50:20: Finished spreading fire
+2026-12-16 11:50:20: Spreading fire...
+2026-12-16 11:50:20: Updating burn time
+2026-12-16 11:50:20: Finished updating burn time
+2026-12-16 11:50:20: Finished spreading fire
+2026-12-16 11:50:20: Spreading fire...
+2026-12-16 11:50:20: Updating burn time
+2026-12-16 11:50:20: Finished updating burn time
+2026-12-16 11:50:20: Finished spreading fire
+2026-12-16 11:50:20: Spreading fire...
+2026-12-16 11:50:20: Updating burn time
+2026-12-16 11:50:20: Finished updating burn time
+2026-12-16 11:50:20: Finished spreading fire
+2026-12-16 11:50:21: Spreading fire...
+2026-12-16 11:50:21: Updating burn time
+2026-12-16 11:50:21: Finished updating burn time
+2026-12-16 11:50:21: Finished spreading fire
+2026-12-16 11:50:21: Spreading fire...
+2026-12-16 11:50:21: Updating burn time
+2026-12-16 11:50:21: Finished updating burn time
+2026-12-16 11:50:21: Finished spreading fire
+2026-12-16 11:50:21: Spreading fire...
+2026-12-16 11:50:21: Updating burn time
+2026-12-16 11:50:21: Finished updating burn time
+2026-12-16 11:50:21: Finished spreading fire
+2026-12-16 11:50:21: Spreading fire...
+2026-12-16 11:50:21: Updating burn time
+2026-12-16 11:50:21: Finished updating burn time
+2026-12-16 11:50:21: Finished spreading fire
+2026-12-16 11:50:21: Spreading fire...
+2026-12-16 11:50:21: Updating burn time
+2026-12-16 11:50:21: Finished updating burn time
+2026-12-16 11:50:21: Finished spreading fire
+2026-12-16 11:50:21: Spreading fire...
+2026-12-16 11:50:21: Updating burn time
+2026-12-16 11:50:21: Finished updating burn time
+2026-12-16 11:50:21: Finished spreading fire
+2026-12-16 11:50:21: Spreading fire...
+2026-12-16 11:50:21: Updating burn time
+2026-12-16 11:50:21: Finished updating burn time
+2026-12-16 11:50:21: Finished spreading fire
+2026-12-16 11:50:21: Spreading fire...
+2026-12-16 11:50:21: Updating burn time
+2026-12-16 11:50:21: Finished updating burn time
+2026-12-16 11:50:21: Finished spreading fire
+2026-12-16 11:50:21: Spreading fire...
+2026-12-16 11:50:21: Updating burn time
+2026-12-16 11:50:21: Finished updating burn time
+2026-12-16 11:50:21: Finished spreading fire
+2026-12-16 11:50:22: Spreading fire...
+2026-12-16 11:50:22: Updating burn time
+2026-12-16 11:50:22: Finished updating burn time
+2026-12-16 11:50:22: Finished spreading fire
+2026-12-16 11:50:22: Spreading fire...
+2026-12-16 11:50:22: Updating burn time
+2026-12-16 11:50:22: Finished updating burn time
+2026-12-16 11:50:22: Finished spreading fire
+2026-12-16 11:50:22: Spreading fire...
+2026-12-16 11:50:22: Updating burn time
+2026-12-16 11:50:22: Finished updating burn time
+2026-12-16 11:50:22: Finished spreading fire
+2026-12-16 11:50:22: Spreading fire...
+2026-12-16 11:50:22: Updating burn time
+2026-12-16 11:50:22: Finished updating burn time
+2026-12-16 11:50:22: Finished spreading fire
+2026-12-16 11:50:22: Spreading fire...
+2026-12-16 11:50:22: Updating burn time
+2026-12-16 11:50:22: Finished updating burn time
+2026-12-16 11:50:22: Finished spreading fire
+2026-12-16 11:50:22: Spreading fire...
+2026-12-16 11:50:22: Updating burn time
+2026-12-16 11:50:22: Finished updating burn time
+2026-12-16 11:50:22: Finished spreading fire
+2026-12-16 11:50:22: Spreading fire...
+2026-12-16 11:50:22: Updating burn time
+2026-12-16 11:50:22: Finished updating burn time
+2026-12-16 11:50:22: Finished spreading fire
+2026-12-16 11:50:22: Spreading fire...
+2026-12-16 11:50:22: Updating burn time
+2026-12-16 11:50:22: Finished updating burn time
+2026-12-16 11:50:22: Finished spreading fire
+2026-12-16 11:50:22: Spreading fire...
+2026-12-16 11:50:22: Updating burn time
+2026-12-16 11:50:22: Finished updating burn time
+2026-12-16 11:50:22: Finished spreading fire
+2026-12-16 11:50:23: Spreading fire...
+2026-12-16 11:50:23: Updating burn time
+2026-12-16 11:50:23: Finished updating burn time
+2026-12-16 11:50:23: Finished spreading fire
+2026-12-16 11:50:23: Spreading fire...
+2026-12-16 11:50:23: Updating burn time
+2026-12-16 11:50:23: Finished updating burn time
+2026-12-16 11:50:23: Finished spreading fire
+2026-12-16 11:50:23: Spreading fire...
+2026-12-16 11:50:23: Updating burn time
+2026-12-16 11:50:23: Finished updating burn time
+2026-12-16 11:50:23: Finished spreading fire
+2026-12-16 11:50:23: Spreading fire...
+2026-12-16 11:50:23: Updating burn time
+2026-12-16 11:50:23: Finished updating burn time
+2026-12-16 11:50:23: Finished spreading fire
+2026-12-16 11:50:23: Spreading fire...
+2026-12-16 11:50:23: Updating burn time
+2026-12-16 11:50:23: Finished updating burn time
+2026-12-16 11:50:23: Finished spreading fire
+2026-12-16 11:50:23: Spreading fire...
+2026-12-16 11:50:23: Updating burn time
+2026-12-16 11:50:23: Finished updating burn time
+2026-12-16 11:50:23: Finished spreading fire
+2026-12-16 11:50:23: Spreading fire...
+2026-12-16 11:50:23: Updating burn time
+2026-12-16 11:50:23: Finished updating burn time
+2026-12-16 11:50:23: Finished spreading fire
+2026-12-16 11:50:23: Spreading fire...
+2026-12-16 11:50:23: Updating burn time
+2026-12-16 11:50:23: Finished updating burn time
+2026-12-16 11:50:23: Finished spreading fire
+2026-12-16 11:50:23: Spreading fire...
+2026-12-16 11:50:23: Updating burn time
+2026-12-16 11:50:23: Finished updating burn time
+2026-12-16 11:50:23: Finished spreading fire
+2026-12-16 11:50:24: Spreading fire...
+2026-12-16 11:50:24: Updating burn time
+2026-12-16 11:50:24: Finished updating burn time
+2026-12-16 11:50:24: Finished spreading fire
+2026-12-16 11:50:24: Spreading fire...
+2026-12-16 11:50:24: Updating burn time
+2026-12-16 11:50:24: Finished updating burn time
+2026-12-16 11:50:24: Finished spreading fire
+2026-12-16 11:50:24: Spreading fire...
+2026-12-16 11:50:24: Updating burn time
+2026-12-16 11:50:24: Finished updating burn time
+2026-12-16 11:50:24: Finished spreading fire
+2026-12-16 11:50:24: Spreading fire...
+2026-12-16 11:50:24: Updating burn time
+2026-12-16 11:50:24: Finished updating burn time
+2026-12-16 11:50:24: Finished spreading fire
+2026-12-16 11:50:24: Spreading fire...
+2026-12-16 11:50:24: Updating burn time
+2026-12-16 11:50:24: Finished updating burn time
+2026-12-16 11:50:24: Finished spreading fire
+2026-12-16 11:50:24: Spreading fire...
+2026-12-16 11:50:24: Updating burn time
+2026-12-16 11:50:24: Finished updating burn time
+2026-12-16 11:50:24: Finished spreading fire
+2026-12-16 11:50:24: Spreading fire...
+2026-12-16 11:50:24: Updating burn time
+2026-12-16 11:50:24: Finished updating burn time
+2026-12-16 11:50:24: Finished spreading fire
+2026-12-16 11:50:24: Spreading fire...
+2026-12-16 11:50:24: Updating burn time
+2026-12-16 11:50:24: Finished updating burn time
+2026-12-16 11:50:24: Finished spreading fire
+2026-12-16 11:50:24: Spreading fire...
+2026-12-16 11:50:24: Updating burn time
+2026-12-16 11:50:24: Finished updating burn time
+2026-12-16 11:50:24: Finished spreading fire
+2026-12-16 11:50:25: Spreading fire...
+2026-12-16 11:50:25: Updating burn time
+2026-12-16 11:50:25: Finished updating burn time
+2026-12-16 11:50:25: Finished spreading fire
+2026-12-16 11:50:25: Spreading fire...
+2026-12-16 11:50:25: Updating burn time
+2026-12-16 11:50:25: Finished updating burn time
+2026-12-16 11:50:25: Finished spreading fire
+2026-12-16 11:50:25: Spreading fire...
+2026-12-16 11:50:25: Updating burn time
+2026-12-16 11:50:25: Finished updating burn time
+2026-12-16 11:50:25: Finished spreading fire
+2026-12-16 11:50:25: Spreading fire...
+2026-12-16 11:50:25: Updating burn time
+2026-12-16 11:50:25: Finished updating burn time
+2026-12-16 11:50:25: Finished spreading fire
+2026-12-16 11:50:25: Spreading fire...
+2026-12-16 11:50:25: Updating burn time
+2026-12-16 11:50:25: Finished updating burn time
+2026-12-16 11:50:25: Finished spreading fire
+2026-12-16 11:50:25: Spreading fire...
+2026-12-16 11:50:25: Updating burn time
+2026-12-16 11:50:25: Finished updating burn time
+2026-12-16 11:50:25: Finished spreading fire
+2026-12-16 11:50:25: Spreading fire...
+2026-12-16 11:50:25: Updating burn time
+2026-12-16 11:50:25: Finished updating burn time
+2026-12-16 11:50:25: Finished spreading fire
+2026-12-16 11:50:25: Spreading fire...
+2026-12-16 11:50:25: Updating burn time
+2026-12-16 11:50:25: Finished updating burn time
+2026-12-16 11:50:25: Finished spreading fire
+2026-12-16 11:50:26: Spreading fire...
+2026-12-16 11:50:26: Updating burn time
+2026-12-16 11:50:26: Finished updating burn time
+2026-12-16 11:50:26: Finished spreading fire
+2026-12-16 11:50:26: Spreading fire...
+2026-12-16 11:50:26: Updating burn time
+2026-12-16 11:50:26: Finished updating burn time
+2026-12-16 11:50:26: Finished spreading fire
+2026-12-16 11:50:26: Spreading fire...
+2026-12-16 11:50:26: Updating burn time
+2026-12-16 11:50:26: Finished updating burn time
+2026-12-16 11:50:26: Finished spreading fire
+2026-12-16 11:50:26: Spreading fire...
+2026-12-16 11:50:26: Updating burn time
+2026-12-16 11:50:26: Finished updating burn time
+2026-12-16 11:50:26: Finished spreading fire
+2026-12-16 11:50:26: Spreading fire...
+2026-12-16 11:50:26: Updating burn time
+2026-12-16 11:50:26: Finished updating burn time
+2026-12-16 11:50:26: Finished spreading fire
+2026-12-16 11:50:27: Generating forest...
+2026-12-16 11:50:27: Generating grass tiles
+2026-12-16 11:50:27: Generating beautiful trees
+2026-12-16 11:50:27: Successfully generated forest

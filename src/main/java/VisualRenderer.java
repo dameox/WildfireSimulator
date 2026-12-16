@@ -7,7 +7,7 @@ public class VisualRenderer extends JFrame {
     JButton startButton;
     private Timer simulationTimer;
     JLabel stepLabel;
-    int step = 0;
+    int step = -1;
 
     // constructor to set up the basic visual elements
     public VisualRenderer(){
@@ -41,9 +41,6 @@ public class VisualRenderer extends JFrame {
                 gridPanel.add(tile);
             }
         }
-        JScrollPane scrollPane = new JScrollPane(gridPanel);
-        scrollPane.setPreferredSize(new Dimension(800, 800));
-        add(scrollPane);
         add(gridPanel);
         setExtendedState(JFrame.MAXIMIZED_BOTH);
         setVisible(true);
@@ -73,7 +70,7 @@ public class VisualRenderer extends JFrame {
     // shows a simple message box after finishing the simulation
     public void showFinishBox(){
         JOptionPane.showMessageDialog(null, "Simulation finished!");
-        step=0;
+        step=-1;
         startButton.setEnabled(true);
     }
 
