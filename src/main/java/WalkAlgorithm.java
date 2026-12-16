@@ -83,25 +83,30 @@ public class WalkAlgorithm {
         for(Point tree : Grid.treePositions) {
             int x = tree.x;
             int y = tree.y;
-            boolean foundFire = false;
 
+
+            if(Grid.grid[x][y].tileState != TileState.TREE) {continue;}
+
+            // count ALL burning neighbours
+            int burningNeighbours = 0;
             for (int tx=-1;tx<2;tx++) {
                 for(int ty=-1;ty<2;ty++) {
                     if(tx==0 && ty==0){continue;}
                     int posX = x+tx;
                     int posY = y+ty;
 
-                    if(posX>=0 && posX<n && posY>=0 && posY<m) {
-                        if(Grid.grid[posX][posY].tileState==TileState.BURNING) {
-                            foundFire = true;
-                            break;
-                        }
+                    if(posX>=0 && posX<n && posY>=0 && posY<m && Grid.grid[posX][posY].tileState==TileState.BURNING) {
+                        burningNeighbours++;
                     }
                 }
-                if(foundFire) {break;}
             }
-            if(foundFire && Math.random()<spread) {
-                toIgnite.add(tree);
+
+            // each burning neighbour ignites independently
+            for (int i = 0; i < burningNeighbours; i++) {
+                if (randomSeed.nextDouble() < spread) {
+                    toIgnite.add(tree);
+                    break;
+                }
             }
         }
         updateBurnTime(burnTicks);
