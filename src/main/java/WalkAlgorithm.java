@@ -20,57 +20,51 @@ public class WalkAlgorithm {
             }
         }
 
-        nPos = TextParser.n / 2;
-        mPos = TextParser.m / 2;
+        nPos = randomSeed.nextInt(TextParser.n);
+        mPos = randomSeed.nextInt(TextParser.m);
         Grid.grid[nPos][mPos].tileState = TileState.TREE;
+        treePositions.add(new Point(nPos, mPos));
+        count = 1;
 
         Logger.log("Generating beautiful trees");
-        while(count < (TextParser.n * TextParser.m)/2) {
+        while(count < (TextParser.n * TextParser.m)*0.5) {
             int walkDirection = randomSeed.nextInt(4);
 
-            if(walkDirection == 0 && mPos > 0) {
-                Grid.grid[nPos][mPos--].tileState = TileState.TREE;
-                if(Grid.grid[nPos][mPos].tileState != TileState.TREE) {
-                    treePositions.add(new Point(nPos, mPos));
-                    count++;
-                }
+
+            if(walkDirection == 0 && mPos > 0) {                     // left
+                mPos--;
+            } else if(walkDirection == 1 && mPos < TextParser.m-1) { // right
+                mPos++;
+            } else if(walkDirection == 2 && nPos > 0) {              // up
+                nPos--;
+            } else if(walkDirection == 3 && nPos < TextParser.n-1) { // down
+                nPos++;
+            } else {
+                continue;
             }
-            if(walkDirection == 1 && mPos < TextParser.m-1) {
-                Grid.grid[nPos][mPos++].tileState = TileState.TREE;
-                if(Grid.grid[nPos][mPos].tileState != TileState.TREE) {
-                    treePositions.add(new Point(nPos, mPos));
-                    count++;
-                }
+
+            if(Grid.grid[nPos][mPos].tileState != TileState.TREE) {
+                Grid.grid[nPos][mPos].tileState = TileState.TREE;
+                treePositions.add(new Point(nPos, mPos));
+                count++;
             }
-            if(walkDirection == 2 && nPos > 0) {
-                Grid.grid[nPos--][mPos].tileState = TileState.TREE;
-                if(Grid.grid[nPos][mPos].tileState != TileState.TREE) {
-                    treePositions.add(new Point(nPos, mPos));
-                    count++;
-                }
-            }
-            if(walkDirection == 3 && nPos < TextParser.n-1) {
-                Grid.grid[nPos++][mPos].tileState = TileState.TREE;
-                if(Grid.grid[nPos][mPos].tileState != TileState.TREE) {
-                    treePositions.add(new Point(nPos, mPos));
-                    count++;
-                }
-            }
-            Grid.treePositions = treePositions;
         }
+        Grid.treePositions = treePositions;
         Logger.log("Successfully generated forest");
     }
 
     //takes the k number of ignition points and sets k number of random trees in a burning state
     public void startIgnition(){
         ArrayList<Point> treePositions = Grid.treePositions;
-        Collections.shuffle(treePositions);
+        Collections.shuffle(treePositions, randomSeed);
         Logger.log("Starting ignition...");
-        for(int i=0;i<TextParser.k;i++){
-            Point p = treePositions.get(i);
+        int k = Math.min(TextParser.k, treePositions.size()); //qucik check for if k bigger than forest
+        for(int i=0;i<k;i++){
+            Point p = treePositions.remove(treePositions.size() - 1);
             Grid.grid[p.x][p.y].tileState=TileState.BURNING;
             Grid.grid[p.x][p.y].burnTime=1;
             Grid.burningPositions.add(p);
+
         }
         Logger.log("Finished ignition");
 
