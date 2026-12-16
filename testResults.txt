@@ -1,31 +1,39 @@
 ==========================================
 WILD FIRE SIMULATION TEST
 ==========================================
+spread=0.3 burnTicks=5 seed=29287262022500
 
 Grid scaling test with k=1
 
 test parameters: n=50 m=50 k=1 tests=10
-avg ticks: 80.8
-avg absolute time: 7.5 ms
+avg ticks: 105.1
+avg absolute time: 104.606 ms
+avg final burned size: 1185.8 tiles (94.9% of the forest)
 
 test parameters: n=100 m=100 k=1 tests=10
-avg ticks: 158.2
-avg absolute time: 7.4 ms
+avg ticks: 142.6
+avg absolute time: 114.831 ms
+avg final burned size: 4990.5 tiles (99.8% of the forest)
 
 test parameters: n=200 m=200 k=1 tests=10
-avg ticks: 317.8
-avg absolute time: 33.8 ms
+avg ticks: 259.4
+avg absolute time: 349.053 ms
+avg final burned size: 19197.0 tiles (96.0% of the forest)
 
-Ignition points test with 100x100 grid)
+Ignition points test with 100x100 grid
+
 test parameters: n=100 m=100 k=5 tests=10
-avg ticks: 110.1
-avg absolute time: 9.0 ms
+avg ticks: 99.9
+avg absolute time: 76.783 ms
+avg final burned size: 4854.1 tiles (97.1% of the forest)
 
 test parameters: n=100 m=100 k=10 tests=10
-avg ticks: 85.3
-avg absolute time: 6.7 ms
+avg ticks: 79.8
+avg absolute time: 66.007 ms
+avg final burned size: 4997.4 tiles (99.9% of the forest)
 
 test parameters: n=100 m=100 k=50 tests=10
-avg ticks: 55.3
-avg absolute time: 4.2 ms
+avg ticks: 50.0
+avg absolute time: 44.823 ms
+avg final burned size: 4992.0 tiles (99.8% of the forest)
 

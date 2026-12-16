@@ -47,14 +47,15 @@ public class VisualRenderer extends JFrame {
     }
 
     // repaints the visual elements to match game logic
-    public void updateRender(){
-        for(int i = 0; i < TextParser.n; i++) {
-            for(int j = 0; j < TextParser.m; j++) {
-                if(Grid.grid[i][j].tileState==TileState.TREE){
+    public void updateRender(Simulation sim){
+        for(int i = 0; i < sim.n; i++) {
+            for(int j = 0; j < sim.m; j++) {
+                int state = sim.stateAt(i, j);
+                if(state==Simulation.TREE){
                     panelTiles[i][j].setBackground(Color.GREEN);
-                }else if(Grid.grid[i][j].tileState==TileState.BURNING){
+                }else if(state==Simulation.BURNING){
                     panelTiles[i][j].setBackground(Color.RED);
-                }else if(Grid.grid[i][j].tileState==TileState.BURNED){
+                }else if(state==Simulation.BURNED){
                     panelTiles[i][j].setBackground(Color.GRAY);
                 } else{
                     panelTiles[i][j].setBackground(Color.WHITE);

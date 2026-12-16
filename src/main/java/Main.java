@@ -2,53 +2,44 @@ import javax.swing.Timer;
 
 public class Main {
     static int timeCount = 0;
+    static Simulation sim;
+    static int run = 0; // how many simulations were started, so every restart gets a new forest
 
     public static void main(String[] args) {
         TextParser.loadInstruction();
-        WalkAlgorithm algo = new WalkAlgorithm();
         VisualRenderer vr = new VisualRenderer();
 
-        algo.generateForest();
-        vr.updateRender();
-
-
+        sim = newSimulation();
+        vr.updateRender(sim);
 
         Timer timer = new Timer(100, null);
 
         timer.addActionListener(e -> {
             if(timeCount==0){
                 timeCount++;
-                algo.startIgnition();
-                vr.updateRender();
+                sim.ignite();
+                vr.updateRender(sim);
             } else {
-                algo.spreadFire(TextParser.n, TextParser.m, TextParser.spread, TextParser.burnTicks);
-                vr.updateRender();
-                if (Grid.burningPositions.isEmpty()) {
+                int burning = sim.stepAll();
+                vr.updateRender(sim);
+                if (burning == 0) {
                     timeCount=0;
                     timer.stop();
                     vr.showFinishBox();
-                    algo.restartSimulation();
-                    algo.generateForest();
-                    vr.updateRender();
+                    sim = newSimulation();
+                    vr.updateRender(sim);
                 }
             }
         });
         vr.startTimer(timer);
-
-
-
     }
 
-    // used in early dev for printing the visuals in the console
-    public static void print2D(Tile[][] mat) {
-        for(int i = 0; i < mat.length; i++) {
-            for (int j = 0; j < mat[i].length; j++) {
-                System.out.print(mat[i][j].tileState + " ");
-            }
-            System.out.println();
-        }
+    // create a new simulation with all the params
+    static Simulation newSimulation() {
+        Simulation s = new Simulation(TextParser.n, TextParser.m, TextParser.k,
+                TextParser.spread, TextParser.burnTicks, TextParser.seed + run);
+        run++;
+        s.generateForest();
+        return s;
     }
-
-
-
 }
